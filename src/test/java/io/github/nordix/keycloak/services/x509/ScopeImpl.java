@@ -95,6 +95,7 @@ public class ScopeImpl implements Scope {
     }
 
     @Override
+    @Deprecated
     public Set<String> getPropertyNames() {
         throw new UnsupportedOperationException("Unimplemented method 'getPropertyNames'");
     }
