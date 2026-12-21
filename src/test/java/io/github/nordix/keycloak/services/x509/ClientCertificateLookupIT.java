@@ -113,8 +113,7 @@ public class ClientCertificateLookupIT {
         while (true) {
             logger.infov("Checking Keycloak readiness: url={0}", ENVOY_BASE_URL);
 
-            try {
-                Response response = target.request().get();
+            try (Response response = target.request().get()) {
                 if (response.getStatusInfo().getFamily() != Response.Status.Family.SERVER_ERROR) {
                     break;
                 }
